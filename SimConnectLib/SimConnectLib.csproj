@@ -31,8 +31,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="CFIT.AppLogger" Version="2026.318.20.1213" />
-    <PackageReference Include="CFIT.AppTools" Version="2026.318.20.1223" />
+    <PackageReference Include="CFIT.AppLogger" Version="2026.336.20.2724" />
+    <PackageReference Include="CFIT.AppTools" Version="2026.336.20.2743" />
   </ItemGroup>
 
   <ItemGroup>

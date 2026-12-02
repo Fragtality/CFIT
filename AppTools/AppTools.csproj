@@ -30,8 +30,8 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="CFIT.AppLogger" Version="2026.318.20.1213" />
-    <PackageReference Include="System.Text.Json" Version="10.0.15" />
+    <PackageReference Include="CFIT.AppLogger" Version="2026.336.20.2724" />
+    <PackageReference Include="System.Text.Json" Version="11.0.0" />
   </ItemGroup>
 
   <ItemGroup>
